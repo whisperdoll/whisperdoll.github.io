@@ -1,5 +1,7 @@
 - name: Home
   link: /
+- name: About
+  link: /about
 - name: Art
   link: /art
 - name: Music
@@ -7,8 +9,6 @@
 - name: Coding
   link: /coding
   collection: projects
-- name: Blog
-  link: /blog
-  collection: posts
-- name: About
-  link: /about
+- name: Writing
+  link: /writing
+  collection: writings
