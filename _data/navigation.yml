@@ -1,14 +1,14 @@
-- name: Home
+- name: home
   link: /
-- name: About
+- name: about
   link: /about
-- name: Art
+- name: art
   link: /art
-- name: Music
+- name: music
   link: /music
-- name: Coding
+- name: coding
   link: /coding
   collection: projects
-- name: Writing
+- name: writing
   link: /writing
   collection: writings

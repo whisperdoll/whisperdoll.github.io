@@ -1,11 +1,10 @@
 ---
-title: Coding
-header: Coding
+title: coding
+header: coding
 permalink: /coding
 ---
-<p>Probably the form of art I engage most in...</p>
 
-<p>Some projects:</p>
+<p>remember coding?</p>
 
 <ul>
   {% for project in site.projects %}
@@ -13,11 +12,11 @@ permalink: /coding
           <h2><a href="{{ project.url | relative_link }}">{{ project.name }}</a></h2>
           {{ project.excerpt }}
           {% if project.link %}
-              <a target="_blank" href="{{ project.link }}">Check it out here</a>
+              <a target="_blank" href="{{ project.link }}">check it out</a>
           {% endif %}
           {% if project.github %}
               {% if project.link %} | {% endif %}
-              <a target="_blank" href="{{ project.github }}">View it on Github</a>
+              <a target="_blank" href="{{ project.github }}">source code</a>
           {% endif %}
       </li>
   {% endfor %}

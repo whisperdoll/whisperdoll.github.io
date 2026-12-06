@@ -9,6 +9,7 @@ body {
   height: 100%;
   font-family: monospace;
   font-weight: 300;
+  font-size: 1rem;
   background-color: $backgroundColor;
   color: $textColor;
 }
@@ -100,11 +101,16 @@ $accentColor2: darken($accentColor1, 13%);
 
   .art-gallery {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
 
     img {
-      width: 50%;
-      margin-bottom: 1rem;
+      width: 400px;
+
+      @media (max-width: 800px) {
+        width: 100%;
+      }
     }
   }
 

@@ -1,6 +1,6 @@
 ---
-title: Projects
-header: Projects
+title: projects
+header: projects
 ---
 <ul>
     {% for project in site.projects %}
@@ -8,15 +8,15 @@ header: Projects
             <h2><a href="{{ project.url | relative_link }}">{{ project.name }}</a></h2>
             {{ project.excerpt }}
             {% if project.link %}
-                <a target="_blank" href="{{ project.link }}">Check it out here</a>
+                <a target="_blank" href="{{ project.link }}">check it out</a>
             {% endif %}
             {% if project.github %}
                 {% if project.link %} | {% endif %}
-                <a target="_blank" href="{{ project.github }}">View it on Github</a>
+                <a target="_blank" href="{{ project.github }}">view it on github</a>
             {% endif %}
         </li>
     {% endfor %}
     <li class="project-item">
-        <h2>I'll put more up soon...</h2>
+        <h2>etc</h2>
     </li>
 </ul>

@@ -1,6 +1,6 @@
 ---
-title: Writing
-header: Writing
+title: writing
+header: writing
 permalink: /writing
 ---
 
